@@ -47,11 +47,11 @@ I'm a B.Tech CSE (AI/ML) student in my 4th semester at **GSFC University, Vadoda
 
 - ✍️ [Medium](https://medium.com/@vaibhavkhushalani)
 - ▶️ [YouTube](https://www.youtube.com/@vaibhav.create)
-- 📸 [Instagram]([https://www.instagram.com/vaibhav.create](https://www.instagram.com/rudrakshpatel777?fqnt=MWljYWhnamZ0amZtYQ==)) — AI workflows, cinematic websites and creative development content
+- 📸 [Instagram]([https://www.instagram.com/rudrakshpatel777](https://www.instagram.com/rudrakshpatel777?fqnt=MWljYWhnamZ0amZtYQ==)) — AI workflows, cinematic websites and creative development content
 
 ## 🔗 Connect
 
 [![Portfolio](https://rudraksh-portfolio-cinematic.vercel.app/)
 [![GitHub](https://github.com/progammer24052025-png)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vaibhav_Khushalani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rudraksh-patel-a07958364 )
-[![Instagram](https://img.shields.io/badge/Instagram-@vaibhav.create-0891B2?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/rudrakshpatel777?fqnt=MWljYWhnamZ0amZtYQ==)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-rudraksh-patel-a07958364?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rudraksh-patel-a07958364 )
+[![Instagram](https://img.shields.io/badge/Instagram-@rudrakshpatel777?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/rudrakshpatel777?fqnt=MWljYWhnamZ0amZtYQ==)
