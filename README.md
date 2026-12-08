@@ -40,8 +40,8 @@ I'm a B.Tech CSE (AI/ML) student in my 4th semester at **GSFC University, Vadoda
 | rudraksh-portfolio-cinematic | [View on GitHub](https://github.com/progammer24052025-png/rudraksh-portfolio-cinematic) |
 | rudraksh-collection-app | [View on GitHub](https://github.com/progammer24052025-png/rudraksh-collection-app) |
 | Jarvis-Advance-V-1.0.0 | [View on GitHub](https://github.com/progammer24052025-png/Jarvis-Advance-V-1.0.0) |
-| Shubh-Sajawat | [View on GitHub](https://github.com/progammer24052025-png/Shubh-Sajawat) |
-| Cinematic Portfolio | [View on GitHub](https://github.com/VaibhavKhushalani/cinematic-portfolio) · [Live site](https://vaibhav-create.vercel.app) |
+| Shubh-Sajawat | [View on GitHub](https://github.com/progammer24052025-png/Shubh-Sajawat) · [Live site](https://shubh-sajawat.vercel.app/) |
+| Cinematic Portfolio | [View on GitHub](https://github.com/VaibhavKhushalani/cinematic-portfolio) · [Live site](https://rudraksh-portfolio-cinematic.vercel.app/) |
 
 ## ✍️ Writing & Content
 
